@@ -11,7 +11,7 @@ const christmas = Mountains_of_Christmas({
 export default function Home() {
   return (
     <div className="text-center my-10">
-      <h1 className={`${christmas.className} text-5xl px-4`}>
+      <h1 className={`${christmas.className} text-5xl px-4 text-[#A52A36]`}>
         The Riddler Family Christmas List
       </h1>
       <SignIn />

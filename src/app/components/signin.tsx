@@ -61,7 +61,7 @@ export default function SignIn() {
         <button
           type="button"
           onClick={toggleMusic}
-          className="bg-blue-200 px-5 py-2 rounded-xl box-pop font-semibold transition duration-300 hover:bg-blue-300"
+          className="bg-green-800 text-white px-5 py-2 rounded-xl box-pop font-semibold transition duration-300 hover:bg-green-700"
         >
           {playing ? "🔇 Turn Music Off" : "🎄 Play Christmas Music"}
         </button>
@@ -72,16 +72,16 @@ export default function SignIn() {
           className="flex flex-col items-center gap-5"
         >
           <input
-            className="bg-blue-200 px-4 py-2 rounded-xl box-pop"
+            className="bg-amber-50 border border-amber-200 px-4 py-2 rounded-xl box-pop"
             placeholder="Name"
             value={name}
             onChange={handleChange}
             required
           />
-          <p className="text-gray-500">
+          <p className="text-stone-600">
             If you have already signed up use the exact same name as before.
           </p>
-          <div className="bg-blue-200 flex flex-col justify-center items-center px-4 py-2 rounded-xl gap-2">
+          <div className="bg-amber-50 border border-amber-200 flex flex-col justify-center items-center px-4 py-2 rounded-xl gap-2">
             <label htmlFor="family" className="font-semibold">
               Choose a family list:
             </label>
@@ -90,14 +90,14 @@ export default function SignIn() {
               id="family"
               value={family}
               onChange={handleFamilyChange}
-              className="rounded-lg box-pop px-2 py-1"
+              className="bg-[#A52A36] text-white rounded-lg box-pop px-2 py-1"
             >
               <option value="Riddler">Riddler</option>
               <option value="palmer">Palmer</option>
               <option value="jones">Jones</option>
             </select>
           </div>
-          <button className="bg-blue-200 px-4 py-2 rounded-xl box-pop font-semibold transition duration-300 hover:bg-blue-300">
+          <button className="bg-green-800 text-white px-4 py-2 rounded-xl box-pop font-semibold transition duration-300 hover:bg-green-700">
             CONTINUE
           </button>
         </form>
